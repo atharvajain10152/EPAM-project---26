@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class problem1TreeOfTrustedServers {
 
     static ArrayList<Integer>[] tree;
     static int[] key;
